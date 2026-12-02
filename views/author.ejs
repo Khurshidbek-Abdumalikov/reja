@@ -1,11 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/main.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"/>
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <title>Portfolio</title>
 </head>
+
 <body>
-    <div>Hello, World!</div>
+    <div class="frame">
+        <div class="main_frame">
+        <div class="left_frame">
+            <div class="left_1">
+                <div class="left_1-1">
+                    <img src="images/profile.png"
+                    width="156px" 
+                    height="142px" 
+                    alt="">
+                </div>
+                <div class="left_1-2"><%=user.name%></div>
+                <div class="left_1-3"><%=user.profession%></div>
+                <div class="left-icons">
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Instagram.svg" class="icon-1">
+                        </div>
+                    </a>
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Facebook.svg" class="icon-1" />
+                        </div>
+                    </a>
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Linkeding.svg" class="icon-1" />
+                        </div>
+                    </a>
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Twitter.svg" class="icon-1" />
+                        </div>
+                    </a>
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Youtube.svg" class="icon-1" />
+                        </div>
+                    </a>
+                    <a class="link_href" href="">
+                        <div class="icon">
+                            <img src="icon/Dribbble.svg" class="icon-1" />
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+            <div class="marginer"></div>  
+
+            <div class="left_2">
+                <div class="about">
+                    <div class="about_1"><span class="about-title">Age:</span> <span><%=user.age%></span></div>
+                    <div class="about_1"><span class="about-title">Residence:</span> <span><%=user.residence%></span></div>
+                    <div class="about_1"><span class="about-title">Freelance:</span> <span><%=user.freelance%></span></div>
+                    <div class="about_1"><span class="about-title">Address:</span> <span><%=user.adress%></span></div>
+                </div>
+            </div>
+            <div class="marginer"></div> 
+
+
+
+
+
+
+                    <% 
+        const percents = [100, 70, 80];
+        const bars = [
+            "progress_bar/Line.svg",
+            "progress_bar/Line-3.svg",
+            "progress_bar/Line-2.svg"
+        ];
+        %>
+
+                <div class="left_3">
+                    <div class="languages">
+                        <div class="lang-title">Languages</div>
+                        <% user.languages.forEach(function(lang, i) { %>
+                            <div class="lang">
+                                <div class="lang_row">
+                                    <span><%= lang %></span>
+                                    <span><%= percents[i] %>%</span>
+                                </div>
+                                <div class="lang-progress">
+                                    <img src="<%= bars[i] %>" />
+                                </div>
+                            </div>
+                        <% }) %>
+                    </div>
+                </div>
+
+            <div class="marginer"></div> 
+
+
+                          <% 
+        const percents1 = [100, 70, 80, 90, 90];
+        const bars1 = [
+            "progress_bar/Line.svg",
+            "progress_bar/Line-3.svg",
+            "progress_bar/Line-2.svg",
+            "progress_bar/Line-4.svg",
+            "progress_bar/Line-5.svg"
+        ];
+        %>
+
+            <div class="left_4">
+                <div class="skills">
+                    <div class="skills-title">Skills</div>
+                    <% user.skills.forEach(function(skill, i) { %>
+                        <div class="skill">
+                            <span><%= skill %></span>
+                        <span><%= percents1[i] %>%</span>
+                        </div>
+                        <div class="lang-progress">
+                                    <img src="<%= bars1[i] %>" />
+                                </div>
+                    <% }) %>
+                </div>
+            </div>
+            <div class="marginer"></div> 
+
+
+
+
+
+
+
+
+
+            <div class="left_5">
+                <div class="extra_skills">
+                    <div class="skills_title">
+                        Extra Skills
+                    </div>
+                    <% for (let i = 0; i < user.extra_skills.length; i++) { %>
+    <div class="extra_row">
+        <span class="extra_icon"> <img src="icon/icons.svg">      </span>
+        <span class="extra_text"><%= user.extra_skills[i] %></span>
+    </div>
+<% } %>
+                </div>
+            </div>
+
+
+
+
+            <div class="marginer"></div> 
+        </div>
+
+
+
+
+
+            <div class="mid_frame"></div>
+            <div class="right_frame"></div>
+        </div>
+    </div>
+    
 </body>
+
 </html>
