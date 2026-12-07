@@ -1,14 +1,13 @@
 // homework
 
-
-function countLetter(letter, word) {
+function raqam(str) {
   let count = 0;
-  for (const character of word) {
-    if (character === letter) {
+
+  for (const son of str) {
+    if (son >= '0' && son <= '9') {
       count++;
     }
   }
   return count;
 }
-
-console.log(countLetter("e", "engineer"));
+console.log(raqam("ad2a232354y79wet0sfgb9"));
