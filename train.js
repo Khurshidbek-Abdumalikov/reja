@@ -1,13 +1,11 @@
-// homework
+function checkContent(a, b) {
+  if (a.length !== b.length) return false;
 
-function raqam(str) {
-  let count = 0;
+  const sortedA = a.split('').sort().join('');
+  const sortedB = b.split('').sort().join('');
 
-  for (const son of str) {
-    if (son >= '0' && son <= '9') {
-      count++;
-    }
-  }
-  return count;
+  return sortedA === sortedB;
 }
-console.log(raqam("ad2a232354y79wet0sfgb9"));
+
+console.log(checkContent("mitgroup", "gmtiprou"));
+console.log(checkContent("mitgroup", "mitgroup1"));
