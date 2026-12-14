@@ -17,7 +17,7 @@ const connectionString = "mongodb+srv://khurshidbekprogrammer72_db_user:z8HbxNag
                 // console.log(client);
                 const app = require("./app")
                 const server = http.createServer(app);
-                let PORT = 3000;
+                let PORT = 3008;
                 server.listen(PORT, function() {
                 console.log(`Server is running on port ${PORT}, http://localhost:${PORT}`);
 });
