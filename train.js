@@ -1,15 +1,14 @@
-// aylantir('salom')
+function countVowels(text) {
+  const vowels = "aeiouAEIOU";
+  let count = 0;
 
-//==========================================================
-
-function findDoublers(soz) {
-  for (let i = 0; i < soz.length; i++) {
-    if (soz.slice(i + 1).includes(soz[i])) {
-      return true
+  for (const letter of text) {
+    if (vowels.includes(letter)) {
+      count++;
     }
   }
-  return false
-}
 
-const result = findDoublers('sslom')
-console.log(result)
+  return count;
+}
+console.log(countVowels("staaaring")); 
+console.log(countVowels("Hello World"));
