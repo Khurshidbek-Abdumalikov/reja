@@ -1,14 +1,7 @@
-function countVowels(text) {
-  const vowels = "aeiouAEIOU";
-  let count = 0;
-
-  for (const letter of text) {
-    if (vowels.includes(letter)) {
-      count++;
-    }
-  }
-
-  return count;
+function reverseSentence(gap) {
+  const words = gap.split(" ");
+  const reversedWords = words.map(w => w.split("").reverse().join(""));
+  return reversedWords.join(" ");
 }
-console.log(countVowels("staaaring")); 
-console.log(countVowels("Hello World"));
+
+console.log(reverseSentence("we like coding")); // "ew ekil gnidoc"
