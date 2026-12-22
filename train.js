@@ -1,7 +1,28 @@
-function reverseSentence(gap) {
-  const words = gap.split(" ");
-  const reversedWords = words.map(w => w.split("").reverse().join(""));
-  return reversedWords.join(" ");
+// function getSquareNumbers(numbers) {
+//   const result = numbers.map(n => ({
+//     number: n,
+//     square: n * n 
+// }));
+// return result;
+// }
+
+// console.log(getSquareNumbers([1, 2, 3]))
+
+
+
+
+
+
+function getSquareNumbers(numbers) {
+  const result = [];
+  for (const num of numbers) {
+    const obj = {
+      number: num,
+      square: num * num,
+    };
+    result.push(obj);
+  }
+  return result;
 }
 
-console.log(reverseSentence("we like coding")); // "ew ekil gnidoc"
+console.log(getSquareNumbers([1, 2, 3]));
