@@ -1,28 +1,7 @@
-// function getSquareNumbers(numbers) {
-//   const result = numbers.map(n => ({
-//     number: n,
-//     square: n * n 
-// }));
-// return result;
-// }
-
-// console.log(getSquareNumbers([1, 2, 3]))
-
-
-
-
-
-
-function getSquareNumbers(numbers) {
-  const result = [];
-  for (const num of numbers) {
-    const obj = {
-      number: num,
-      square: num * num,
-    };
-    result.push(obj);
-  }
-  return result;
+function palindromCheck(str) {
+  const reversed = str.split("").reverse().join("");
+  return str === reversed;
 }
 
-console.log(getSquareNumbers([1, 2, 3]));
+console.log(palindromCheck("dad"));
+console.log(palindromCheck("son"));
